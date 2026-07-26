@@ -1,5 +1,7 @@
 # map_spawns script
 
+![SICK ICON](./brand_img.png)
+
 CS2 script to cycle through player spawns on maps that are included in the Premier mode.
 
 ## Installing
